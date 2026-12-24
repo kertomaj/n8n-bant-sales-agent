@@ -1,6 +1,6 @@
 # BANT sales agent
 
-[n8n portfolio](https://github.com/kertomaj) · Technical case study · 5 nodes
+[n8n portfolio](https://github.com/kertomaj) · 5 nodes
 
 A sales team needs enough context to qualify an enquiry without asking the same questions twice. A chat agent gathers budget, authority, need and timeline across messages.
 
